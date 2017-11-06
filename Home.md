@@ -1,1 +1,3 @@
-.
+The CARMEN--MHD code is maintained by Anna Karina Fontes Gomes (annakfg@gmail.com), Muller Moreira Souza Lopes\footnote{mullermslopes@gmail.com} and Margarete Oliveira Domingues (margarete.domingues@inpe.br), members of the (Wavelet and Applications) research group in Brazilian Institute for Space Research (INPE) at São José dos Campos, Brazil.
+
+If you want to cite CARMEN--MHD code, you can refer our article published by Gomes et al. 2015 (https://doi.org/10.1016/j.apnum.2015.01.007)
